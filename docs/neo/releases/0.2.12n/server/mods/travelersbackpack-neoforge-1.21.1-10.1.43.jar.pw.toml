@@ -1,0 +1,8 @@
+name = "Traveler's Backpack"
+filename = "travelersbackpack-neoforge-1.21.1-10.1.43.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rlloIFEV/versions/AhoYalvq/travelersbackpack-neoforge-1.21.1-10.1.43.jar"
+hash-format = "sha512"
+hash = "2cb1571092a4a6700005a77b65b2fccaabf7f5b80979e25f6f41b9bdc4b06ef0249dbab255c9861ca22f3f9cc01ce1efacd6228dd79b8c7ddae58791d64be462"

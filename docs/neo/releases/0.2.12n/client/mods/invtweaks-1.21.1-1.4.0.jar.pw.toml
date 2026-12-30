@@ -1,0 +1,13 @@
+name = "Inventory Tweaks ReFoxed"
+filename = "invtweaks-1.21.1-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9488/21/invtweaks-1.21.1-1.4.0.jar"
+hash-format = "sha512"
+hash = "907bace942aa3e9ad898a7700668936ed36bcd874798179099e42eebd322c4c0541bb6e445b99308a59789240e882fd2ec6da1825ec7ba7ee2ff6ffae6327bbc"
+
+[update]
+[update.curseforge]
+file-id = 9488021
+project-id = 976858

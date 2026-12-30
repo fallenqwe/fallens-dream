@@ -1,0 +1,13 @@
+name = "NoTimeOut"
+filename = "notimeout-1.21.1-1.0.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/PcexUBVK/versions/y195vxrG/notimeout-1.21.1-1.0.1.jar"
+hash-format = "sha512"
+hash = "dbfa02862d93bca87e511ee54c10a87ccc7713cbd2080ad37576402cb105ff0f259f9a03a3aa091fa436762aff7d144f8e68ac9e8c37743b6300390872360e80"
+
+[update]
+[update.modrinth]
+mod-id = "PcexUBVK"
+version = "y195vxrG"

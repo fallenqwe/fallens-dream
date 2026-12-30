@@ -1,0 +1,8 @@
+name = "Sophisticated Backpacks"
+filename = "sophisticatedbackpacks-1.21.1-3.26.28.2310.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TyCTlI4b/versions/EMF5GBdO/sophisticatedbackpacks-1.21.1-3.26.28.2310.jar"
+hash-format = "sha512"
+hash = "78ac5db05280d9e6147f418dc94fed3290680a77a44be8eda3629f99b38344d63e154764dcbd6ad70af5ec1cc27feafff8679bb732f03eba979d35775fa7b5c6"

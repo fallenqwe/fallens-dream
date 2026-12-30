@@ -1,0 +1,13 @@
+name = "Fallen's Dream NeoForge client"
+author = "Fallen"
+version = "0.2.12n"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "f7ef039eaa6c0cabfce9eec0126573ad9011b3af35ec61b11d843f812fc9e64a"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.264"
