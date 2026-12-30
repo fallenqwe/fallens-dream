@@ -1,4 +1,4 @@
-Fallen's Dream 1.21.1 / NeoForge 21.1.264 — 0.2.11n
+Fallen's Dream 1.21.1 / NeoForge 21.1.264 — 0.2.12n
 
 1. Скачайте ZIP своей ОС из downloads/.
 2. Prism Launcher → Добавить экземпляр → Импорт → выбрать ZIP.
